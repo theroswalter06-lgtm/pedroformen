@@ -41,6 +41,6 @@ v30: WHAT CUSTOMERS SAY has a language switch (English / Tagalog / Taglish / Ori
 v31: Tagalog rewritten in plainer, more Filipino wording (REVIEWS[].tr.tl and RVT.tl in index.html).
 
 ORDER MANAGEMENT (admin.html)
-- Upload this WHOLE folder to Netlify (index.html, admin.html, _headers, images, assets).
-- Admin page: https://YOUR-SITE.netlify.app/admin.html  (password is set in Apps Script > Script properties > ADMIN_PASSWORD).
+- Upload this WHOLE folder to your GitHub repo (index.html, admin.html, vercel.json, images, assets). Vercel redeploys automatically.
+- Admin page: https://pedroskincareformen.vercel.app/admin.html  (password is set in Apps Script > Script properties > ADMIN_PASSWORD).
 - Backend and full setup steps: see pedro-email-setup/SETUP-EMAIL.md (separate download; do not upload it to the website).
